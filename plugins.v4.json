@@ -454,6 +454,19 @@
         "工具"
       ],
       "minVersion": "4.14.0"
+    },
+    {
+      "id": "napcat-plugin-template",
+      "name": "插件模板",
+      "version": "1.0.2",
+      "description": "NapCat 插件开发模板 - 快速开始你的插件开发",
+      "author": "Your Name",
+      "homepage": "https://github.com/HolyFoxCode/napcat-plugin-template",
+      "downloadUrl": "https://github.com/HolyFoxCode/napcat-plugin-template/releases/download/v1.0.2/napcat-plugin-template.zip",
+      "tags": [
+        "工具"
+      ],
+      "minVersion": "4.14.0"
     }
   ]
 }
