@@ -14,7 +14,8 @@
         "官方",
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 5674
     },
     {
       "id": "napcat-plugin-cleaner",
@@ -28,7 +29,8 @@
         "官方",
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 5674
     },
     {
       "id": "napcat-plugin-debug",
@@ -41,7 +43,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1085
     },
     {
       "id": "napcat-plugin-group-manager",
@@ -56,7 +59,8 @@
         "工具",
         "管理"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 2548
     },
     {
       "id": "napcat-plugin-auto-tasks",
@@ -70,7 +74,8 @@
         "工具",
         "定时任务"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 2427
     },
     {
       "id": "napcat-plugin-tsai",
@@ -84,7 +89,8 @@
         "工具",
         "AI"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1030
     },
     {
       "id": "napcat-plugin-auto-clear",
@@ -98,7 +104,8 @@
         "工具",
         "管理"
       ],
-      "minVersion": "4.14.13"
+      "minVersion": "4.14.13",
+      "downloadCount": 395
     },
     {
       "id": "napcat-plugin-group-revoke",
@@ -112,7 +119,8 @@
         "群管",
         "撤回"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1373
     },
     {
       "id": "napcat-plugin-bilibili",
@@ -126,7 +134,8 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.13"
+      "minVersion": "4.14.13",
+      "downloadCount": 3057
     },
     {
       "id": "napcat-plugin-puppeteer",
@@ -140,7 +149,8 @@
         "工具",
         "渲染"
       ],
-      "minVersion": "4.14.13"
+      "minVersion": "4.14.13",
+      "downloadCount": 2391
     },
     {
       "id": "napcat-plugin-ssqq",
@@ -153,7 +163,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.13"
+      "minVersion": "4.14.13",
+      "downloadCount": 8202
     },
     {
       "id": "napcat-plugin-qemoji",
@@ -167,7 +178,8 @@
         "工具",
         "表情"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1149
     },
     {
       "id": "napcat-plugin-qqemoji",
@@ -181,7 +193,8 @@
         "工具",
         "表情"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1721
     },
     {
       "id": "napcat-plugin-hjm",
@@ -195,7 +208,8 @@
         "语音",
         "哈基米"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1762
     },
     {
       "id": "napcat-plugin-steam-depot",
@@ -208,7 +222,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 410
     },
     {
       "id": "napcat-plugin-autoaccept",
@@ -222,7 +237,8 @@
         "群管",
         "自动"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1351
     },
     {
       "id": "napcat-plugin-diytitle",
@@ -236,7 +252,8 @@
         "工具",
         "头衔"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 772
     },
     {
       "id": "napcat-plugin-qq-version",
@@ -249,7 +266,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1009
     },
     {
       "id": "napcat-plugin-terraria-wiki",
@@ -262,7 +280,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 236
     },
     {
       "id": "napcat-plugin-epic-free",
@@ -276,7 +295,8 @@
         "订阅",
         "游戏"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 607
     },
     {
       "id": "napcat-plugin-openclaw",
@@ -291,7 +311,8 @@
         "工具",
         "自动化"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 221
     },
     {
       "id": "napcat-plugin-minecraft-connector",
@@ -304,7 +325,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.13"
+      "minVersion": "4.14.13",
+      "downloadCount": 673
     },
     {
       "id": "napcat-plugin-email",
@@ -319,7 +341,8 @@
         "邮件",
         "SMTP"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 485
     },
     {
       "id": "napcat-plugin-auto-to-like",
@@ -332,7 +355,8 @@
       "tags": [
         "娱乐"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1262
     },
     {
       "id": "napcat-plugin-master",
@@ -345,7 +369,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 659
     },
     {
       "id": "napcat-plugin-checkin",
@@ -359,7 +384,8 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1355
     },
     {
       "id": "napcat-plugin-aichat",
@@ -373,7 +399,8 @@
         "工具",
         "AI"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1106
     },
     {
       "id": "napcat-plugin-groupname",
@@ -386,7 +413,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 311
     },
     {
       "id": "napcat-plugin-novel-downloader",
@@ -400,7 +428,8 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 476
     },
     {
       "id": "napcat-plugin-douyin",
@@ -414,7 +443,8 @@
         "工具",
         "娱乐"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 1202
     },
     {
       "id": "napcat-plugin-gscore-adapter",
@@ -427,7 +457,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 695
     },
     {
       "id": "napcat-plugin-manborvc",
@@ -440,7 +471,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 785
     },
     {
       "id": "napcat-plugin-mqtt",
@@ -453,7 +485,8 @@
       "tags": [
         "工具"
       ],
-      "minVersion": "4.14.0"
+      "minVersion": "4.14.0",
+      "downloadCount": 133
     }
   ]
 }
